@@ -1,9 +1,9 @@
-# Build Date: 2026-11-28 08:55:22 +0800
-# Rule Count: 59
+# Build Date: 2026-12-01 16:14:57 +0800
+# Rule Count: 60
 # Source:
 #   - https://ruleset.skk.moe/Clash/non_ip/ai.txt: https://ruleset.skk.moe/Clash/non_ip/ai.txt
 
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,ai.com
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN,claude.site
 DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN,ai.google.dev

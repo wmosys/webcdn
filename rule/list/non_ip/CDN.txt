@@ -1,4 +1,4 @@
-# Build Date: 2026-10-24 04:50:57 +0800
+# Build Date: 2026-12-01 16:14:57 +0800
 # Rule Count: 136
 # Source:
 #   - https://ruleset.skk.moe/Clash/domainset/cdn.txt: https://ruleset.skk.moe/Clash/domainset/cdn.txt
@@ -6,7 +6,7 @@
 #   - https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt: https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt
 #   - https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt: https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt
 
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,cdn-msp.jmcomic.me
 DOMAIN,cdn-msp.18comic.org
 DOMAIN,cdn-msp.18comic.vip
