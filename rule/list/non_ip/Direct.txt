@@ -1,8 +1,8 @@
-# Build Date: 2026-10-29 06:04:03 +0800
-# Rule Count: 245
+# Build Date: 2026-12-17 07:41:10 +0800
+# Rule Count: 318
 # Source:
 #   - Direct: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.list
-#   - https://raw.githubusercontent.com/wmosys/webcdn/refs/heads/main/rule/set/non_ip/direct.txt: https://raw.githubusercontent.com/wmosys/webcdn/refs/heads/main/rule/set/non_ip/direct.txt
+#   - https://raw.githubusercontent.com/wmosys/webcdn/refs/heads/main/rule/set/non_ip/Direct.txt: https://raw.githubusercontent.com/wmosys/webcdn/refs/heads/main/rule/set/non_ip/Direct.txt
 
 DOMAIN,ad.10010.com
 DOMAIN,ad.12306.cn
@@ -235,6 +235,42 @@ DOMAIN-KEYWORD,wb_ad
 DOMAIN-KEYWORD,weather-adge.apple.com
 DOMAIN-KEYWORD,weather-edge.apple.com
 DOMAIN-KEYWORD,westlawchina
+PROCESS-NAME,BaiduNetdisk_mac
+PROCESS-NAME,BitComet
+PROCESS-NAME,ClashX
+PROCESS-NAME,DownloadService
+PROCESS-NAME,Folx
+PROCESS-NAME,LocalSend
+PROCESS-NAME,LogiOptions
+PROCESS-NAME,LogiOptionsDaemon
+PROCESS-NAME,NetTransport
+PROCESS-NAME,SunloginClient_Desktop
+PROCESS-NAME,SunloginClient_Helper
+PROCESS-NAME,Thunder
+PROCESS-NAME,ThunderVIP
+PROCESS-NAME,Transmission
+PROCESS-NAME,UUBooster
+PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrentHelper
+PROCESS-NAME,amuled
+PROCESS-NAME,aria2c
+PROCESS-NAME,clash
+PROCESS-NAME,cloudflared
+PROCESS-NAME,fdm
+PROCESS-NAME,parsecd
+PROCESS-NAME,privoxy
+PROCESS-NAME,qBittorrent
+PROCESS-NAME,qbittorrent*
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,ss-local
+PROCESS-NAME,tailscaled
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,transmission-qt
+PROCESS-NAME,trojan
+PROCESS-NAME,trojan-go
+PROCESS-NAME,uTorrent
+PROCESS-NAME,v2ray
+PROCESS-NAME,xray
 DOMAIN-SUFFIX,dsm.mosy.xyz
 DOMAIN-SUFFIX,dsm2.mosy.xyz
 DOMAIN-SUFFIX,s2a.mosy.xyz
@@ -249,3 +285,40 @@ DOMAIN-SUFFIX,bjnet2.com
 DOMAIN-SUFFIX,kkws.cn
 DOMAIN-SUFFIX,kayak.com.cn
 DOMAIN-SUFFIX,dash.cloudflare.com
+PROCESS-NAME,nebula
+PROCESS-NAME,nebula.exe
+PROCESS-NAME,kkwsvpn
+PROCESS-NAME,kkwsvpn.exe
+PROCESS-NAME,odonate
+PROCESS-NAME,odonate.exe
+PROCESS-NAME,naive
+PROCESS-NAME,leaf
+PROCESS-NAME,v2ray.exe
+PROCESS-NAME,xray.exe
+PROCESS-NAME,naive.exe
+PROCESS-NAME,trojan.exe
+PROCESS-NAME,trojan-go.exe
+PROCESS-NAME,ss-local.exe
+PROCESS-NAME,privoxy.exe
+PROCESS-NAME,leaf.exe
+PROCESS-NAME,Surge
+PROCESS-NAME,Surge 2
+PROCESS-NAME,Surge 3
+PROCESS-NAME,Surge 4
+PROCESS-NAME,Surge%202
+PROCESS-NAME,Surge%203
+PROCESS-NAME,Surge%204
+PROCESS-NAME,aria2c.exe
+PROCESS-NAME,BitComet.exe
+PROCESS-NAME,fdm.exe
+PROCESS-NAME,NetTransport.exe
+PROCESS-NAME,qbittorrent.exe
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,ThunderVIP.exe
+PROCESS-NAME,transmission-daemon.exe
+PROCESS-NAME,transmission-qt.exe
+PROCESS-NAME,uTorrent.exe
+PROCESS-NAME,WebTorrent.exe
+PROCESS-NAME,WebTorrent Helper
+PROCESS-NAME,Logi Options
+PROCESS-NAME,Logi Options Daemon
