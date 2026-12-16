@@ -8,4 +8,18 @@ DOMAIN-SUFFIX,wiki.metacubex.one
 DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,nodeseek.com
 DOMAIN-SUFFIX,geneldns.com
+# Apple 开发者与 Gatekeeper/证书在线校验（极小流量，避免国内 CDN 异常导致应用启动卡顿）
+DOMAIN-SUFFIX,developer.apple.com
+DOMAIN,ocsp.apple.com
+DOMAIN,ocsp-a.g.aaplimg.com
+DOMAIN,ocsp2.apple.com
+DOMAIN,ocsp2.g.aaplimg.com
+DOMAIN,crl.apple.com
+DOMAIN,certs.apple.com
+DOMAIN,valid.apple.com
+DOMAIN,api.apple-cloudkit.com
+DOMAIN,testflight.apple.com
+DOMAIN,sandbox.itunes.apple.com
+DOMAIN,itunes.apple.com
+DOMAIN,apps.apple.com
 ################## EOF ##################

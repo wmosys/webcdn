@@ -18,7 +18,4 @@ DOMAIN-SUFFIX,smokingpipes.com
 DOMAIN-SUFFIX,pipeuncle.com
 DOMAIN-SUFFIX,70cigars.com
 DOMAIN-SUFFIX,tecon-gmbh.de
-# Gatekeeper 在线公证/OCSP 检查：国内 CDN 节点证书错误会导致打开新软件卡一分钟，强制走代理远端解析
-DOMAIN,ocsp.apple.com
-DOMAIN,ocsp-a.g.aaplimg.com
 ################## EOF ##################
