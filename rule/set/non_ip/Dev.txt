@@ -1,0 +1,11 @@
+#########################################
+# Dev Domain
+#########################################
+DOMAIN-SUFFIX,postman.com
+DOMAIN-SUFFIX,dbeaver.io
+DOMAIN-SUFFIX,element-plus.org
+DOMAIN-SUFFIX,wiki.metacubex.one
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,geneldns.com
+################## EOF ##################

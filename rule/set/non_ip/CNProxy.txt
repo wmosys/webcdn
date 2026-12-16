@@ -1,8 +1,6 @@
 #########################################
 # Mainland Domain 直连
 #########################################
-DOMAIN-SUFFIX,bmjsub.org
-DOMAIN-SUFFIX,bjnet2.com
 DOMAIN-SUFFIX,docker.1ms.run
 DOMAIN-SUFFIX,docker.sparkcr.cn
 DOMAIN-SUFFIX,hub.rat.dev

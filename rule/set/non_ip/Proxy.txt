@@ -1,19 +1,14 @@
 #########################################
-# Globla Domain
+# Global Domain
 #########################################
-DOMAIN-SUFFIX,postman.com
 DOMAIN-SUFFIX,mojie.live
-DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,doghubx.top
 DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,1password.com
-DOMAIN-SUFFIX,dbeaver.io
-DOMAIN-SUFFIX,element-plus.org
 DOMAIN-SUFFIX,xn--a-2h9a4s792d.xyz
 DOMAIN-SUFFIX,哆啦a梦.xyz
 DOMAIN-SUFFIX,mikanani.me
-DOMAIN-SUFFIX,wiki.metacubex.one
 DOMAIN-SUFFIX,cults3d.com
 DOMAIN-SUFFIX,macwk.cn
 DOMAIN-SUFFIX,whiskybase.com
@@ -23,6 +18,7 @@ DOMAIN-SUFFIX,smokingpipes.com
 DOMAIN-SUFFIX,pipeuncle.com
 DOMAIN-SUFFIX,70cigars.com
 DOMAIN-SUFFIX,tecon-gmbh.de
-DOMAIN-SUFFIX,nodeseek.com
-DOMAIN-SUFFIX,geneldns.com
+# Gatekeeper 在线公证/OCSP 检查：国内 CDN 节点证书错误会导致打开新软件卡一分钟，强制走代理远端解析
+DOMAIN,ocsp.apple.com
+DOMAIN,ocsp-a.g.aaplimg.com
 ################## EOF ##################

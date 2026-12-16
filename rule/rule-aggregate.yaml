@@ -25,11 +25,11 @@ groups:
   # 直连指不应该被去广告分流规则屏蔽的域名、IP等，请将此分流规则置于去广告规则之前。
   Direct:
     outputs:
-      non_ip: {path: "rule/list/non_ip/Direct.txt", include: ["$domain"]}
+      non_ip: {path: "rule/list/non_ip/Direct.txt", include: ["$domain", PROCESS-NAME]}
       ip: {path: "rule/list/ip/Direct.txt", include: ["$ip"]}
     sources: 
       - Direct
-      - "https://raw.githubusercontent.com/wmosys/webcdn/refs/heads/main/rule/set/non_ip/direct.txt"
+      - "https://raw.githubusercontent.com/wmosys/webcdn/refs/heads/main/rule/set/non_ip/Direct.txt"
 
   AI:
     outputs:
