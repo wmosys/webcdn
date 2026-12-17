@@ -1,10 +1,10 @@
 # 规则编译日志
 
-- 编译日期：2026-12-17 07:41:10 +0800
+- 编译日期：2026-12-18 05:40:32 +0800
 
 ## ChinaIP
 - 输出文件：`rule/list/non_ip/ChinaIP.txt`（0 条）
-- 输出文件：`rule/list/ip/ChinaIP.txt`（3849 条）
+- 输出文件：`rule/list/ip/ChinaIP.txt`（3848 条）
 - 成功源：
 - `https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt` -> `https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt`
 - 失败源：
@@ -24,7 +24,7 @@
 - 无
 
 ## AI
-- 输出文件：`rule/list/non_ip/AI.txt`（60 条）
+- 输出文件：`rule/list/non_ip/AI.txt`（59 条）
 - 输出文件：`rule/list/ip/AI.txt`（0 条）
 - 成功源：
 - `https://ruleset.skk.moe/Clash/non_ip/ai.txt` -> `https://ruleset.skk.moe/Clash/non_ip/ai.txt`
@@ -34,7 +34,7 @@
 - 无
 
 ## CDN
-- 输出文件：`rule/list/non_ip/CDN.txt`（133 条）
+- 输出文件：`rule/list/non_ip/CDN.txt`（132 条）
 - 输出文件：`rule/list/ip/CDN.txt`（0 条）
 - 成功源：
 - `https://ruleset.skk.moe/Clash/domainset/cdn.txt` -> `https://ruleset.skk.moe/Clash/domainset/cdn.txt`
@@ -147,7 +147,7 @@
 - 无
 
 ## Download
-- 输出文件：`rule/list/non_ip/Download.txt`（10 条）
+- 输出文件：`rule/list/non_ip/Download.txt`（9 条）
 - 输出文件：`rule/list/ip/Download.txt`（0 条）
 - 成功源：
 - `https://ruleset.skk.moe/Clash/domainset/download.txt` -> `https://ruleset.skk.moe/Clash/domainset/download.txt`

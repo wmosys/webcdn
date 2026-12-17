@@ -1,16 +1,15 @@
-# Build Date: 2026-12-01 16:14:57 +0800
-# Rule Count: 10
+# Build Date: 2026-12-18 05:40:32 +0800
+# Rule Count: 9
 # Source:
 #   - https://ruleset.skk.moe/Clash/domainset/download.txt: https://ruleset.skk.moe/Clash/domainset/download.txt
 #   - https://ruleset.skk.moe/Clash/non_ip/download.txt: https://ruleset.skk.moe/Clash/non_ip/download.txt
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
-DOMAIN-WILDCARD,download*.mediafire.com
-DOMAIN-WILDCARD,ftp.??.debian.org
-DOMAIN-WILDCARD,ftp.??.freebsd.org
-DOMAIN-WILDCARD,s3.*.backblazeb2.com
 DOMAIN-WILDCARD,*.s3.*.backblazeb2.com
 DOMAIN-WILDCARD,cdn-*.comaps.app
 DOMAIN-WILDCARD,cdn-*.comaps.tech
 DOMAIN-WILDCARD,cdn-*.organicmaps.app
 DOMAIN-WILDCARD,dl-*.mypikpak.com
+DOMAIN-WILDCARD,download*.mediafire.com
+DOMAIN-WILDCARD,ftp.??.debian.org
+DOMAIN-WILDCARD,ftp.??.freebsd.org
+DOMAIN-WILDCARD,s3.*.backblazeb2.com
