@@ -1,5 +1,5 @@
-# Build Date: 2026-12-19 05:28:49 +0800
-# Rule Count: 3850
+# Build Date: 2026-12-21 04:58:00 +0800
+# Rule Count: 3849
 # Source:
 #   - https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt: https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt
 
@@ -364,7 +364,6 @@
 45.12.90.0/24
 45.40.192.0/18
 45.61.200.0/23
-45.61.226.0/24
 45.65.20.0/22
 45.67.223.0/24
 45.81.34.0/24
