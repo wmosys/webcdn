@@ -1,5 +1,5 @@
-# Build Date: 2026-12-18 05:40:32 +0800
-# Rule Count: 59
+# Build Date: 2026-12-24 06:28:18 +0800
+# Rule Count: 60
 # Source:
 #   - https://ruleset.skk.moe/Clash/non_ip/ai.txt: https://ruleset.skk.moe/Clash/non_ip/ai.txt
 
@@ -55,6 +55,7 @@ DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN,bridge.claudeusercontent.com
 DOMAIN,server.self-serve.windsurf.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
