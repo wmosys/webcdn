@@ -1,10 +1,10 @@
 # 规则编译日志
 
-- 编译日期：2026-12-24 06:28:18 +0800
+- 编译日期：2026-12-25 06:24:04 +0800
 
 ## ChinaIP
 - 输出文件：`rule/list/non_ip/ChinaIP.txt`（0 条）
-- 输出文件：`rule/list/ip/ChinaIP.txt`（3860 条）
+- 输出文件：`rule/list/ip/ChinaIP.txt`（3856 条）
 - 成功源：
 - `https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt` -> `https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt`
 - 失败源：
